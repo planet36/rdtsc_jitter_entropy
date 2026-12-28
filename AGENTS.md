@@ -80,8 +80,8 @@ reader closes the pipe.  It exits with an error unless `-k` is an integer from 1
 
 ## Conventions
 
-Before writing any prose, including code comments and chat replies, read @COMMENT-STYLE.md
-and follow its rules.
+Before writing any prose, including code comments, commit messages, and chat replies, read
+@COMMENT-STYLE.md and follow its rules.
 
 Every source file and script starts with an SPDX header (`MPL-2.0`).
 
